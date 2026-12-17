@@ -1,0 +1,24 @@
+# Node.js
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+kubeconfig
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
