@@ -11,3 +11,4 @@
 - [1.5. The project, step 3](https://github.com/vilho4/devops_with_kubernetes/tree/1.5)
 - [1.6. The project, step 4](https://github.com/vilho4/devops_with_kubernetes/tree/1.6)
 - [1.7. External access with Ingress](https://github.com/vilho4/devops_with_kubernetes/tree/1.7)
+- [1.8. The project, step 5](https://github.com/vilho4/devops_with_kubernetes/tree/1.8)
